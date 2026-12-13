@@ -1,0 +1,38 @@
+{
+  "diverse": {
+    "n_pairs": 26,
+    "baseline_detection": 0.5769230769230769,
+    "modified_detection": 0.6153846153846154,
+    "mean_score_delta": -0.12373147502498907,
+    "lost": 4,
+    "gained": 5,
+    "median_char_ngram_similarity": 0.7802385100123802
+  },
+  "ensemble": {
+    "n_pairs": 26,
+    "baseline_detection": 0.6538461538461539,
+    "modified_detection": 0.5384615384615384,
+    "mean_score_delta": -0.25012837149275907,
+    "lost": 5,
+    "gained": 2,
+    "median_char_ngram_similarity": 0.7802385100123802
+  },
+  "style": {
+    "n_pairs": 26,
+    "baseline_detection": 0.2692307692307692,
+    "modified_detection": 0.38461538461538464,
+    "mean_score_delta": 0.5630881911093348,
+    "lost": 2,
+    "gained": 5,
+    "median_char_ngram_similarity": 0.7802385100123802
+  },
+  "tfidf": {
+    "n_pairs": 26,
+    "baseline_detection": 0.7307692307692307,
+    "modified_detection": 0.6153846153846154,
+    "mean_score_delta": -0.30977710959990495,
+    "lost": 5,
+    "gained": 2,
+    "median_char_ngram_similarity": 0.7802385100123802
+  }
+}

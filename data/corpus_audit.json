@@ -1,0 +1,65 @@
+{
+  "counts": {
+    "lang": {
+      "en": 180,
+      "ru": 184
+    },
+    "generator": {
+      "human": 95,
+      "SmolLM2-360M-Instruct": 91,
+      "Qwen2.5-0.5B-Instruct": 92,
+      "gemma-3-270m-it": 86
+    },
+    "mode": {
+      "source": 95,
+      "title": 71,
+      "continue": 59,
+      "summary": 71,
+      "rewrite": 68
+    },
+    "split": {
+      "train": 225,
+      "val": 68,
+      "test": 71
+    }
+  },
+  "original_documents": 95,
+  "max_cross_class_char_gap": 13,
+  "median_cross_class_char_gap": 3.0,
+  "markdown_like_texts": 0,
+  "meta_only_weighted_pr_auc": 0.4582999749645903,
+  "meta_only_weighted_roc_auc": 0.4330722677109291,
+  "weighted_base_rate": 0.5,
+  "generation_acceptance": {
+    "Qwen2.5-0.5B-Instruct": {
+      "en": {
+        "accepted": 48,
+        "attempted": 48
+      },
+      "ru": {
+        "accepted": 48,
+        "attempted": 48
+      }
+    },
+    "SmolLM2-360M-Instruct": {
+      "en": {
+        "accepted": 47,
+        "attempted": 48
+      },
+      "ru": {
+        "accepted": 45,
+        "attempted": 48
+      }
+    },
+    "gemma-3-270m-it": {
+      "en": {
+        "accepted": 43,
+        "attempted": 48
+      },
+      "ru": {
+        "accepted": 44,
+        "attempted": 48
+      }
+    }
+  }
+}
