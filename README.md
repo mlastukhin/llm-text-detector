@@ -1,16 +1,16 @@
 # Детектор нейрослопа
 
-Определяет, похож ли текст на сгенерированный. На публичной выборке PR-AUC — 0,889, F1 — 0,802.
+Детектор для задания курса. Проверяет, похож ли текст на написанный языковой моделью.
 
 ## Запуск
 
-Нужен Python 3.12. Модель работает на CPU без интернета.
+Нужен Python 3.12. Веса лежат в файле [detector.joblib](detector.joblib).
 
 ```bash
 python -m pip install -r requirements.txt
 python predict.py --input input.jsonl --output predictions.csv
 ```
 
-В `input.jsonl` на каждой строке — объект с `id` и `text`. На выходе CSV с `id,score,pred`. Метка `1` означает, что модель считает текст сгенерированным.
+В каждой строке входного файла должны быть `id` и `text`. В выходном CSV `pred=1` означает, что детектор пометил текст как сгенерированный.
 
-[Веса](detector.joblib) · [Отчёт](REPORT.md) · [Датасет](data/paired_corpus.parquet) · [Common Crawl](cc_share.csv) · [Как повторить эксперименты](REPRODUCE.md)
+[Отчёт с результатами](REPORT.md), [датасет](data/paired_corpus.parquet) и [таблица по Common Crawl](cc_share.csv). Команды для повторения экспериментов лежат в [REPRODUCE.md](REPRODUCE.md).
